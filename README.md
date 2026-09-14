@@ -67,7 +67,3 @@ The dataset contains 662 pizza restaurant reviews with the following fields:
 - `Rating` - Rating from 1 to 5
 - `Date` - Review date
 - `Sentiment` - Classified sentiment (positive, negative, neutral)
-
-## License
-
-MIT
